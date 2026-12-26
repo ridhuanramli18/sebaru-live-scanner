@@ -1,1 +1,117 @@
-<h1>SEBARU LIVE SCANNER</h1>
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEBARU LIVE ATTENDANCE</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#071426;
+  color:white;
+  min-height:100vh;
+}
+header{
+  background:#102746;
+  padding:22px;
+  text-align:center;
+  border-bottom:2px solid #168cff;
+}
+header h1{margin:0;font-size:25px}
+header p{color:#a9c9e9;margin:8px 0 0}
+main{
+  max-width:700px;
+  margin:30px auto;
+  padding:18px;
+}
+.panel{
+  background:#102746;
+  border:1px solid #245078;
+  border-radius:16px;
+  padding:22px;
+  margin-bottom:18px;
+}
+.status{
+  text-align:center;
+  color:#8dc7ff;
+  font-weight:bold;
+}
+.camera{
+  background:#020914;
+  border:2px dashed #287dc2;
+  border-radius:12px;
+  min-height:260px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#8ca9c5;
+  padding:20px;
+}
+button{
+  width:100%;
+  padding:16px;
+  margin-top:16px;
+  border:0;
+  border-radius:10px;
+  background:#087de0;
+  color:white;
+  font-size:17px;
+  font-weight:bold;
+}
+.note{
+  color:#a9c9e9;
+  font-size:13px;
+  line-height:1.6;
+  text-align:center;
+}
+footer{
+  text-align:center;
+  color:#7896b5;
+  padding:20px;
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>SEBARU LIVE SCANNER</h1>
+  <p>SK BANDAR BARU SENTUL · 2027</p>
+</header>
+
+<main>
+  <section class="panel">
+    <div class="status">● SISTEM SCANNER</div>
+    <h2>Imbas QR Kehadiran</h2>
+    <div class="camera">
+      <div>
+        <h3>KAMERA BELUM DIAKTIFKAN</h3>
+        <p>Ruang paparan kamera akan muncul di sini.</p>
+      </div>
+    </div>
+    <button type="button" disabled>
+      SCANNER BELUM DIAKTIFKAN
+    </button>
+  </section>
+
+  <section class="panel">
+    <h3>STATUS IMBASAN</h3>
+    <p class="status">MENUNGGU SAMBUNGAN SELAMAT</p>
+    <p class="note">
+      Nama murid, kelas dan status kehadiran akan dipaparkan
+      selepas sambungan sistem disahkan.
+    </p>
+  </section>
+
+  <p class="note">
+    SEBARU ATTENDANCE HELPER<br>
+    Sistem Pengurusan Kehadiran SKBBS
+  </p>
+</main>
+
+<footer>SKBBS SMART SCHOOL 2027</footer>
+</body>
+</html>
